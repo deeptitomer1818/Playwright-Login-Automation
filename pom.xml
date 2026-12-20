@@ -57,6 +57,19 @@
         <version>7.10.2</version>
         <scope>test</scope>
     </dependency>
+    <!-- REST Assured (Gemini API call karne ke liye) -->
+<dependency>
+    <groupId>io.rest-assured</groupId>
+    <artifactId>rest-assured</artifactId>
+    <version>5.5.0</version>
+</dependency>
+
+<!-- org.json (JSON read karne ke liye) -->
+<dependency>
+    <groupId>org.json</groupId>
+    <artifactId>json</artifactId>
+    <version>20240303</version>
+</dependency>
   </dependencies>
 
   <build>
